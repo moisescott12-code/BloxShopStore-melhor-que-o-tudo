@@ -1,0 +1,8 @@
+{
+  "name": "BloxShopStore - Premium Blox Fruits Accounts",
+  "description": "A high-end marketplace for Blox Fruits accounts featuring AI-powered account valuation and premium listings.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
